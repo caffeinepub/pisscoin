@@ -14,7 +14,9 @@ import { toast } from "sonner";
 const CA = "2pDdYPaT2Ww2aVPoa1mw2P8gokctwk8b4ifkNfBApump";
 const X_COMMUNITY = "https://x.com/i/communities/2037316603373814109";
 const MASCOT_IMG =
-  "/assets/uploads/img_4033-019d2d23-4ba2-77b0-b915-1efc2a105884-1.jpeg";
+  "/assets/uploads/img_4033-019d2d29-01d3-7329-aa2a-bd6826b53e34-1.jpeg";
+const BANNER_IMG =
+  "/assets/uploads/img_4035-019d2d29-03d0-73e6-b577-baabbfd92be9-2.jpeg";
 
 function CopyCA({ className = "" }: { className?: string }) {
   const [copied, setCopied] = useState(false);
@@ -244,6 +246,15 @@ export default function App() {
                 />
               </div>
             </motion.div>
+          </div>
+
+          {/* ── BANNER IMAGE ── */}
+          <div className="mt-8">
+            <img
+              src={BANNER_IMG}
+              alt="$PISSCOIN banner"
+              className="w-full rounded-2xl border-2 border-black overflow-hidden max-h-72 object-cover"
+            />
           </div>
         </div>
       </section>
