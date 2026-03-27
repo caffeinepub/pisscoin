@@ -13,6 +13,8 @@ import { toast } from "sonner";
 
 const CA = "2pDdYPaT2Ww2aVPoa1mw2P8gokctwk8b4ifkNfBApump";
 const X_COMMUNITY = "https://x.com/i/communities/2037316603373814109";
+const MASCOT_IMG =
+  "/assets/uploads/img_4033-019d2d23-4ba2-77b0-b915-1efc2a105884-1.jpeg";
 
 function CopyCA({ className = "" }: { className?: string }) {
   const [copied, setCopied] = useState(false);
@@ -36,128 +38,6 @@ function CopyCA({ className = "" }: { className?: string }) {
         <Copy className="w-3 h-3 shrink-0" />
       )}
     </button>
-  );
-}
-
-function MascotSVG() {
-  return (
-    <svg
-      role="img"
-      aria-label="$PISSCOIN mascot — a smiling golden liquid droplet with coins"
-      viewBox="0 0 220 320"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className="w-full h-full"
-    >
-      <title>$PISSCOIN Mascot</title>
-      <path
-        d="M110 20 C110 20 30 110 30 195 C30 256 64 295 110 295 C156 295 190 256 190 195 C190 110 110 20 110 20Z"
-        fill="#F1F51A"
-        stroke="#101010"
-        strokeWidth="5"
-      />
-      <ellipse
-        cx="80"
-        cy="130"
-        rx="18"
-        ry="32"
-        fill="white"
-        fillOpacity="0.3"
-        transform="rotate(-20 80 130)"
-      />
-      <circle cx="88" cy="185" r="14" fill="#101010" />
-      <circle cx="132" cy="185" r="14" fill="#101010" />
-      <circle cx="93" cy="180" r="5" fill="white" />
-      <circle cx="137" cy="180" r="5" fill="white" />
-      <path
-        d="M88 215 Q110 235 132 215"
-        stroke="#101010"
-        strokeWidth="5"
-        strokeLinecap="round"
-        fill="none"
-      />
-      <circle
-        cx="45"
-        cy="160"
-        r="16"
-        fill="#E7F216"
-        stroke="#101010"
-        strokeWidth="3"
-      />
-      <text
-        x="45"
-        y="165"
-        textAnchor="middle"
-        fontSize="11"
-        fill="#101010"
-        fontWeight="bold"
-      >
-        $
-      </text>
-      <circle
-        cx="178"
-        cy="140"
-        r="13"
-        fill="#E7F216"
-        stroke="#101010"
-        strokeWidth="3"
-      />
-      <text
-        x="178"
-        y="145"
-        textAnchor="middle"
-        fontSize="10"
-        fill="#101010"
-        fontWeight="bold"
-      >
-        $
-      </text>
-      <circle
-        cx="165"
-        cy="230"
-        r="10"
-        fill="#79D83A"
-        stroke="#101010"
-        strokeWidth="2.5"
-      />
-      <text
-        x="165"
-        y="235"
-        textAnchor="middle"
-        fontSize="8"
-        fill="#101010"
-        fontWeight="bold"
-      >
-        $
-      </text>
-      <circle
-        cx="50"
-        cy="240"
-        r="7"
-        fill="#F1F51A"
-        fillOpacity="0.6"
-        stroke="#101010"
-        strokeWidth="2"
-      />
-      <circle
-        cx="185"
-        cy="185"
-        r="5"
-        fill="#F1F51A"
-        fillOpacity="0.5"
-        stroke="#101010"
-        strokeWidth="1.5"
-      />
-      <circle
-        cx="35"
-        cy="200"
-        r="4"
-        fill="white"
-        fillOpacity="0.4"
-        stroke="#101010"
-        strokeWidth="1.5"
-      />
-    </svg>
   );
 }
 
@@ -190,9 +70,11 @@ export default function App() {
             className="flex items-center gap-2.5"
             data-ocid="nav.link"
           >
-            <div className="w-9 h-9 rounded-full bg-piss-yellow border-2 border-black flex items-center justify-center text-lg leading-none">
-              💛
-            </div>
+            <img
+              src={MASCOT_IMG}
+              alt="$PISSCOIN mascot"
+              className="w-9 h-9 rounded-full object-cover border-2 border-black"
+            />
             <span className="font-bricolage font-extrabold text-black text-sm tracking-widest uppercase">
               $PISSCOIN
             </span>
@@ -355,7 +237,11 @@ export default function App() {
               className="flex justify-center"
             >
               <div className="w-52 h-72 sm:w-64 sm:h-80 md:w-72 md:h-96">
-                <MascotSVG />
+                <img
+                  src={MASCOT_IMG}
+                  alt="$PISSCOIN mascot"
+                  className="w-full h-full object-contain"
+                />
               </div>
             </motion.div>
           </div>
@@ -636,9 +522,11 @@ export default function App() {
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-10 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-4">
-                <div className="w-9 h-9 rounded-full bg-piss-yellow border-2 border-white/20 flex items-center justify-center text-lg">
-                  💛
-                </div>
+                <img
+                  src={MASCOT_IMG}
+                  alt="$PISSCOIN mascot"
+                  className="w-9 h-9 rounded-full object-cover border-2 border-white/20"
+                />
                 <span className="font-bricolage font-extrabold text-white text-sm tracking-widest uppercase">
                   $PISSCOIN
                 </span>
